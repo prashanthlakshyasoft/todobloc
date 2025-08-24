@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798348385949",
+    "project_id": "todobloc-5818a",
+    "storage_bucket": "todobloc-5818a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798348385949:android:8445dda3f902c2c8df7e74",
+        "android_client_info": {
+          "package_name": "com.example.todobloc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClaZW46oy41WI09CqIVcmVRzVJigjEZeM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
